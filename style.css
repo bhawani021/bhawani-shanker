@@ -56,6 +56,14 @@ h4 { margin: 22px 0 7px; font-size: 15px; }
 .contact-links { display: flex; flex-wrap: wrap; gap: 8px 17px; margin: 13px 0; font-size: 13px; }
 .contact-links a { text-decoration: none; }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-top: 11px; font-size: 13px; }
+.actions a { display: inline-flex; align-items: center; gap: 7px; }
+.button-icon { width: 16px; height: 16px; fill: currentColor; flex: 0 0 16px; }
+.project-button { min-height: 36px; padding: 8px 12px; border-radius: 5px; color: #fff; }
+.project-button:hover { color: #fff; }
+.github-button { border-color: #24292f; background: #24292f; }
+.github-button:hover { border-color: #343a40; background: #343a40; }
+.linkedin-button { border-color: #0a66c2; background: #0a66c2; }
+.linkedin-button:hover { border-color: #004182; background: #004182; }
 .button { display: inline-block; padding: 7px 11px; border: 1px solid var(--accent); border-radius: 4px; background: var(--accent); color: #073640; font-size: 13px; font-weight: 800; text-decoration: none; }
 .button:hover { background: #76e3da; color: #073640; }
 .button-secondary { border-color: #0f766e; background: transparent; color: #0f766e; }
@@ -95,11 +103,20 @@ h4 { margin: 22px 0 7px; font-size: 15px; }
 .page-main > h1 { margin-bottom: 12px; }
 .page-intro { max-width: 650px; margin-bottom: 28px; color: #4d5864; }
 .article-list { margin: 20px 0 0; padding: 0; list-style: none; }
-.article-list li { display: flex; flex-direction: column-reverse; gap: 3px; padding: 17px 0; border-top: 1px solid var(--line); }
+.article-card { display: grid; grid-template-columns: 144px 1fr; gap: 18px; align-items: start; padding: 18px 0; border-top: 1px solid var(--line); }
 .article-list li:last-child { border-bottom: 1px solid var(--line); }
+.article-thumbnail { width: 144px; height: 81px; border-radius: 5px; object-fit: cover; background: #102a43; }
+.article-thumbnail--llm { display: grid; place-items: center; background: linear-gradient(135deg, #102a43, #0f766e); color: #fff; font-size: 12px; font-weight: 800; letter-spacing: 1.5px; }
+.article-thumbnail--llm::before { content: "LLM / ENGINEERING"; }
+.article-thumbnail--enterprise { display: grid; place-items: center; background: linear-gradient(135deg, #1d4ed8, #38bdf8); color: #fff; font-size: 11px; font-weight: 800; letter-spacing: 1px; text-align: center; }
+.article-thumbnail--enterprise::before { content: "AI / ENTERPRISE"; }
+.article-card-content { min-width: 0; }
+.article-card-content time { display: block; margin-bottom: 5px; }
+.article-card-content h2 { margin: 0 0 5px; font-size: 17px; line-height: 1.35; }
+.article-card-content p { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.55; }
+.article-card-content h2 a { color: var(--text); text-decoration: none; }
+.article-card-content h2 a:hover { color: var(--link); text-decoration: underline; }
 .article-list time, .article-date { color: var(--muted); font-size: 12px; }
-.article-list a { width: fit-content; color: var(--text); font-size: 18px; font-weight: 600; text-decoration: none; }
-.article-list a:hover { color: var(--link); text-decoration: underline; }
 .article-page { max-width: 790px; }
 .back-link { display: inline-block; margin-bottom: 24px; font-size: 13px; text-decoration: none; }
 .article-page h1 { max-width: 740px; margin-bottom: 12px; font-size: clamp(30px, 5vw, 39px); }
@@ -154,6 +171,9 @@ h4 { margin: 22px 0 7px; font-size: 15px; }
   .profile-intro h1 { font-size: 30px; }
   .quick-facts { grid-template-columns: 1fr; }
   .job-header { flex-direction: column; gap: 5px; }
+  .article-card { grid-template-columns: 112px 1fr; gap: 12px; }
+  .article-thumbnail { width: 112px; height: 63px; }
+  .article-card-content h2 { font-size: 15px; }
   .job-role { text-align: left; }
   .contact-list div { grid-template-columns: 85px 1fr; }
   .footer-inner > span:nth-child(2) { margin-left: 0; }
