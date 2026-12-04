@@ -102,6 +102,24 @@ h4 { margin: 22px 0 7px; font-size: 15px; }
 .page-main { min-height: calc(100vh - 128px); padding-top: 36px; padding-bottom: 48px; }
 .page-main > h1 { margin-bottom: 12px; }
 .page-intro { max-width: 650px; margin-bottom: 28px; color: #4d5864; }
+.project-page > h1 { margin-bottom: 8px; }
+.project-page .page-intro { margin-bottom: 18px; }
+.project-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; align-items: stretch; }
+.project-card { display: flex; min-width: 0; flex-direction: column; margin: 0; padding: 16px; border: 1px solid var(--line); border-radius: 9px; background: var(--surface); }
+.project-card h2 { margin-bottom: 5px; font-size: 19px; overflow-wrap: anywhere; }
+.project-card .article-date { display: block; margin-bottom: 10px; }
+.project-card > .project-thumbnail { width: 100%; margin-bottom: 12px; }
+.project-card > p { margin-bottom: 12px; font-size: 14px; }
+.project-details { margin-top: 2px; }
+.project-details summary { color: #0f766e; font-size: 13px; font-weight: 700; cursor: pointer; }
+.project-details summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.project-details-body { padding-top: 10px; }
+.project-details-body > p { font-size: 13px; }
+.project-details-body h3 { margin-top: 14px; }
+.project-card .project-diagram { width: 100%; }
+.project-card > .actions { gap: 8px; margin-top: auto; padding-top: 14px; }
+.project-thumbnail { display: block; width: min(100%, 600px); height: auto; margin: 0 0 18px; border-radius: 8px; }
+.project-diagram { display: block; width: min(100%, 850px); height: auto; margin: 14px 0 20px; border: 1px solid var(--line); border-radius: 8px; background: #f4f8fb; }
 .article-list { margin: 20px 0 0; padding: 0; list-style: none; }
 .article-card { display: grid; grid-template-columns: 144px 1fr; gap: 18px; align-items: start; padding: 18px 0; border-top: 1px solid var(--line); }
 .article-list li:last-child { border-bottom: 1px solid var(--line); }
@@ -142,6 +160,8 @@ h4 { margin: 22px 0 7px; font-size: 15px; }
 
 @media (max-width: 700px) {
   .container { width: min(100% - 32px, 540px); }
+  .project-grid { grid-template-columns: 1fr; }
+  .project-card { padding: 14px; }
   .nav { min-height: 62px; }
   .menu-toggle { display: grid; gap: 5px; padding: 9px 5px; border: 0; background: transparent; }
   .menu-toggle span:not(.sr-only) { display: block; width: 21px; height: 2px; background: var(--text); }

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="74" y1="53" x2="1093" y2="650" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#102A43"/>
+      <stop offset="1" stop-color="#0F766E"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="430" y1="311" x2="736" y2="555" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5EEAD4"/>
+      <stop offset="1" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" rx="28" fill="url(#bg)"/>
+  <circle cx="1095" cy="68" r="180" fill="#fff" fill-opacity=".035"/>
+  <circle cx="82" cy="655" r="200" fill="#5EEAD4" fill-opacity=".06"/>
+  <text x="72" y="77" fill="#99F6E4" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="3">AI PROJECT · BANKING</text>
+  <text x="72" y="133" fill="#fff" font-family="Arial,sans-serif" font-size="40" font-weight="700">Intelligent Complaint Classifier</text>
+  <rect x="72" y="181" width="307" height="377" rx="20" fill="#fff" fill-opacity=".09" stroke="#fff" stroke-opacity=".16"/>
+  <text x="100" y="224" fill="#B6C8D8" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="1.5">CUSTOMER COMPLAINT</text>
+  <rect x="100" y="250" width="248" height="15" rx="7.5" fill="#D9E7F2" fill-opacity=".78"/>
+  <rect x="100" y="280" width="224" height="15" rx="7.5" fill="#D9E7F2" fill-opacity=".48"/>
+  <rect x="100" y="310" width="238" height="15" rx="7.5" fill="#D9E7F2" fill-opacity=".48"/>
+  <rect x="100" y="340" width="174" height="15" rx="7.5" fill="#D9E7F2" fill-opacity=".48"/>
+  <rect x="100" y="397" width="116" height="34" rx="17" fill="#164E63"/>
+  <text x="123" y="420" fill="#A5F3FC" font-family="Arial,sans-serif" font-size="14" font-weight="700">BANKING</text>
+  <path d="M398 370h55" stroke="#9AE6D8" stroke-width="4" stroke-linecap="round"/>
+  <path d="m443 356 16 14-16 14" stroke="#9AE6D8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="470" y="235" width="260" height="270" rx="24" fill="#fff" fill-opacity=".12" stroke="#5EEAD4" stroke-opacity=".65" stroke-width="2"/>
+  <circle cx="600" cy="315" r="42" fill="url(#accent)" fill-opacity=".22"/>
+  <path d="M600 285v60m-30-30h60m-51-21 42 42m0-42-42 42" stroke="#8FF5E3" stroke-width="5" stroke-linecap="round"/>
+  <text x="600" y="393" fill="#fff" font-family="Arial,sans-serif" font-size="22" font-weight="700" text-anchor="middle">PROMPT ENGINE</text>
+  <text x="600" y="427" fill="#B6C8D8" font-family="Arial,sans-serif" font-size="16" text-anchor="middle">Zero-shot · Few-shot</text>
+  <text x="600" y="454" fill="#B6C8D8" font-family="Arial,sans-serif" font-size="16" text-anchor="middle">Role-based · Instructions</text>
+  <path d="M749 370h55" stroke="#9AE6D8" stroke-width="4" stroke-linecap="round"/>
+  <path d="m794 356 16 14-16 14" stroke="#9AE6D8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="821" y="255" width="307" height="230" rx="20" fill="#fff" fill-opacity=".09" stroke="#fff" stroke-opacity=".16"/>
+  <text x="850" y="298" fill="#B6C8D8" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="1.5">CLASSIFIED &amp; ROUTED</text>
+  <rect x="850" y="327" width="249" height="58" rx="12" fill="#0F766E"/>
+  <circle cx="878" cy="356" r="9" fill="#99F6E4"/>
+  <text x="900" y="363" fill="#fff" font-family="Arial,sans-serif" font-size="18" font-weight="700">Billing &amp; payments</text>
+  <rect x="850" y="402" width="174" height="34" rx="17" fill="#fff" fill-opacity=".1"/>
+  <text x="872" y="424" fill="#B6C8D8" font-family="Arial,sans-serif" font-size="14">Support queue</text>
+</svg>

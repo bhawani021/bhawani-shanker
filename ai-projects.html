@@ -23,15 +23,27 @@
       </div>
     </nav>
   </header>
-  <main class="container page-main">
+  <main class="container page-main project-page">
     <h1>AI Projects</h1>
     <p class="page-intro">Practical projects exploring AI experimentation, complaint classification, local language models, and performance evaluation.</p>
 
-    <article class="content-section">
-      <h2>intelligent-complaint-classifier</h2>
-      <time class="article-date" datetime="2026-12-04">December 4, 2026</time>
-      <p>An AI-powered banking complaint classifier that explores zero-shot, few-shot, role-based, and instruction-based prompting to improve complaint classification accuracy and routing using Python and Ollama.</p>
-      <div class="actions">
+    <div class="project-grid">
+      <article class="content-section project-card">
+        <h2>intelligent-complaint-classifier</h2>
+        <time class="article-date" datetime="2026-12-04">December 4, 2026</time>
+        <img class="project-thumbnail" src="source/projects/intelligent-complaint-classifier.svg" alt="Banking complaint flows through an AI classifier into a routed support category" width="1200" height="675">
+        <p>Classifies banking complaints into six categories with a local Ollama model, and compares four prompt strategies using offline evaluation.</p>
+        <details class="project-details">
+          <summary>Project details &amp; high-level design</summary>
+          <div class="project-details-body">
+            <p>Users can classify an individual complaint or compare zero-shot, few-shot, role-based, and instruction-based prompting against a labeled dataset. The evaluator compares predictions with ground truth, calculates metrics, ranks strategies, and saves a JSON report. Built with Python and includes automated tests.</p>
+            <h3>High-level design</h3>
+            <p><strong>Classification:</strong> CLI input &rarr; prompt strategy selection &rarr; prompt engine &rarr; local Ollama model &rarr; category validation &rarr; result.</p>
+            <p><strong>Evaluation:</strong> labeled dataset &rarr; four prompt strategies &rarr; model predictions &rarr; ground-truth comparison &rarr; metrics and ranking &rarr; JSON report.</p>
+            <img class="project-diagram" src="source/projects/intelligent-complaint-classifier-hld.svg" alt="High-level design diagram showing classification and evaluation flows from CLI input or labeled data to results">
+          </div>
+        </details>
+        <div class="actions">
         <a class="button project-button github-button" href="https://github.com/bhawani021/intelligent-complaint-classifier" target="_blank" rel="noreferrer">
           <svg class="button-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0-3 18.5c.5.1.7-.2.7-.5v-1.8c-2.8.6-3.4-1.2-3.4-1.2-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.6 1.1 1.6 1.1.9 1.5 2.4 1 3 .8.1-.7.4-1 .7-1.3-2.3-.3-4.7-1.1-4.7-5a3.9 3.9 0 0 1 1.1-2.7c-.1-.3-.5-1.3.1-2.7 0 0 .9-.3 2.8 1.1a9.8 9.8 0 0 1 5.1 0c2-1.4 2.8-1.1 2.8-1.1.6 1.4.2 2.4.1 2.7a3.9 3.9 0 0 1 1.1 2.7c0 3.8-2.3 4.7-4.6 5 .4.3.7.9.7 1.8v2.7c0 .3.2.6.7.5A9.5 9.5 0 0 0 12 2.5Z"/></svg>
           GitHub
@@ -45,13 +57,24 @@
           Medium
         </a>
       </div>
-    </article>
+      </article>
 
-    <article class="content-section">
-      <h2>llm-playground-benchmarking</h2>
-      <time class="article-date" datetime="2026-11-30">November 30, 2026</time>
-      <p>A lightweight LLM playground for experimenting with local language models, inference parameters, token usage, response quality, latency and performance benchmarking using Python, Ollama and Streamlit.</p>
-      <div class="actions">
+      <article class="content-section project-card">
+        <h2>llm-playground-benchmarking</h2>
+        <time class="article-date" datetime="2026-11-30">November 30, 2026</time>
+        <img class="project-thumbnail" src="source/projects/llm-playground-benchmarking.svg" alt="LLM benchmarking dashboard showing response latency, token throughput, and quality metrics" width="1200" height="675">
+        <p>Explore local Ollama models through a Streamlit playground and compare model latency, token throughput, and response quality.</p>
+        <details class="project-details">
+          <summary>Project details &amp; high-level design</summary>
+          <div class="project-details-body">
+            <p>Use the web interface or CLI to select a model, stream responses, and configure prompts and inference settings. Review token and context usage, latency, time to first token, and tokens per second. Benchmarks compare models across warm-up and measured runs, with summaries, charts, and CSV export.</p>
+            <h3>High-level design</h3>
+            <p><strong>Playground:</strong> Streamlit or CLI &rarr; model selection and inference configuration &rarr; shared LLM client &rarr; local Ollama model. Streamed output, token usage, and inference metrics return to the interface.</p>
+            <p><strong>Benchmark:</strong> selected models and shared prompt &rarr; warm-up and measured runs &rarr; benchmark runner &rarr; latency, time-to-first-token, and token-throughput metrics &rarr; summaries, charts, and CSV.</p>
+            <img class="project-diagram" src="source/projects/llm-playground-benchmarking-hld.svg" alt="High-level design diagram showing the playground inference path and model benchmarking workflow">
+          </div>
+        </details>
+        <div class="actions">
         <a class="button project-button github-button" href="https://github.com/bhawani021/llm-playground-benchmarking" target="_blank" rel="noreferrer">
           <svg class="button-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.5 9.5 0 0 0-3 18.5c.5.1.7-.2.7-.5v-1.8c-2.8.6-3.4-1.2-3.4-1.2-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.6 1.1 1.6 1.1.9 1.5 2.4 1 3 .8.1-.7.4-1 .7-1.3-2.3-.3-4.7-1.1-4.7-5a3.9 3.9 0 0 1 1.1-2.7c-.1-.3-.5-1.3.1-2.7 0 0 .9-.3 2.8 1.1a9.8 9.8 0 0 1 5.1 0c2-1.4 2.8-1.1 2.8-1.1.6 1.4.2 2.4.1 2.7a3.9 3.9 0 0 1 1.1 2.7c0 3.8-2.3 4.7-4.6 5 .4.3.7.9.7 1.8v2.7c0 .3.2.6.7.5A9.5 9.5 0 0 0 12 2.5Z"/></svg>
           GitHub
@@ -65,7 +88,8 @@
           Medium
         </a>
       </div>
-    </article>
+      </article>
+    </div>
   </main>
   <footer class="site-footer">
     <div class="container footer-inner">
