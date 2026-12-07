@@ -68,7 +68,7 @@ h4 { margin: 22px 0 7px; font-size: 15px; }
 .button:hover { background: #76e3da; color: #073640; }
 .button-secondary { border-color: #0f766e; background: transparent; color: #0f766e; }
 .button-secondary:hover { border-color: var(--accent); background: #dcfdf8; color: #0f766e; }
-.quick-facts { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; margin-top: 18px; padding: 0; }
+.quick-facts { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; margin-top: 18px; }
 .quick-facts p { min-height: 91px; margin: 0; padding: 13px; border: 1px solid var(--line); border-top: 3px solid var(--accent); border-radius: 6px; background: var(--surface); color: #4d5d6e; font-size: 12px; line-height: 1.4; }
 .quick-facts strong { display: block; margin-bottom: 4px; color: #102a43; font-size: 23px; line-height: 1.1; letter-spacing: -.035em; }
 
@@ -158,6 +158,10 @@ h4 { margin: 22px 0 7px; font-size: 15px; }
 .footer-inner > span:first-child { color: var(--text); font-weight: 600; }
 .footer-inner a { color: #0f766e; text-decoration: none; }
 
+@media (max-width: 900px) {
+  .quick-facts { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
 @media (max-width: 700px) {
   .container { width: min(100% - 32px, 540px); }
   .project-grid { grid-template-columns: 1fr; }
@@ -175,7 +179,7 @@ h4 { margin: 22px 0 7px; font-size: 15px; }
   .job-title { font-size: 16px; }
   .intro-copy { font-size: 14px; }
   .contact-links { gap: 6px 13px; font-size: 12px; }
-  .quick-facts { grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 14px; padding: 0; }
+  .quick-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 14px; }
   .quick-facts p { min-height: 88px; padding: 12px; }
   .skills-list div { grid-template-columns: 1fr; gap: 1px; }
   .two-column { grid-template-columns: 1fr; }
@@ -189,7 +193,6 @@ h4 { margin: 22px 0 7px; font-size: 15px; }
   .profile-intro { grid-template-columns: 1fr; }
   .profile-photo { width: 112px; height: 120px; }
   .profile-intro h1 { font-size: 30px; }
-  .quick-facts { grid-template-columns: 1fr; }
   .job-header { flex-direction: column; gap: 5px; }
   .article-card { grid-template-columns: 112px 1fr; gap: 12px; }
   .article-thumbnail { width: 112px; height: 63px; }
